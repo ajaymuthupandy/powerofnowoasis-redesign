@@ -1,0 +1,56 @@
+{
+  "site": "powerofnowoasis",
+  "originalUrl": "https://powerofnowoasis.com",
+  "originalDomain": "powerofnowoasis.com",
+  "siteType": "single-page",
+  "industry": "yoga-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Fuzzy Bubbles (closest Google match to the hand-sketched logo wordmark)",
+    "allowed": ["Fuzzy Bubbles", "Garet"],
+    "maxFamilies": 2,
+    "$note": "Logo font for headings, menu, buttons and footer links; Garet (the site's own uploaded font) for body copy"
+  },
+  "colours": {
+    "brand": ["#00878F", "#004347"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "$why": "Original site header is sticky; single-page menu needs to stay reachable",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#100 Coastal Minimalism",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid", "#65 Immersive Full-Screen"],
+    "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "User asked for one design style; chose #100 Coastal Minimalism to keep the original white / aqua / teal beachfront theme.",
+    "No links to powerofnowoasis.com (blog section dropped for that reason)."
+  ]
+}

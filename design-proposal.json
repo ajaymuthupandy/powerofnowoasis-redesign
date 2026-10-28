@@ -1,0 +1,13 @@
+{
+  "site": "powerofnowoasis",
+  "industry": "yoga-school",
+  "style": { "primary": "#100 Coastal Minimalism", "supporting": [], "layout": ["#62 Asymmetric Grid", "#65 Immersive Full-Screen"], "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven"] },
+  "fonts": ["Fuzzy Bubbles", "Garet"],
+  "palette": ["#00878F", "#004347", "#E0F6F8"],
+  "hero": "full-bleed bamboo shala photo with slow drift, sketch-font heading bottom-left over a deep-teal floor fade, turtle badge hanging from the top edge",
+  "sections": ["full-bleed shala hero", "turtle-badge photo pair + facts (about)", "training: graduation photo panel + checklist board", "retreats: deep-teal split with flower-bath photo and add-on list", "classes: price-card switcher (regular / KITAS / KTP) with tall photo", "why-us bento of short facts and photo tiles", "video lightbox + review carousel", "contact form beside map card", "compact deep-teal footer"],
+  "motifs": ["turtle badge shape (flat top, round base) from the logo as photo frame", "faint turtle outline watermark from logo-turtle-dark.png"],
+  "components": ["HangingBadgeLogo", "KineticHeading", "PriceSwitcher", "ReviewCarousel", "VideoLightbox", "BentoFacts"],
+  "header": "sticky, transparent over hero then white; hanging turtle badge left, menu right, contact pill",
+  "footer": "deep teal, white logo, visit / hours / links in one row, copyright line"
+}
